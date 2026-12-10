@@ -7,7 +7,7 @@ license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.13"
 dependencies = [
   "psycopg>=3.2",
-  "bcrypt>=4.2",
+  "bcrypt>=5.1.0",
   "bustan[starlette]==2.0.3",
 ]
 
